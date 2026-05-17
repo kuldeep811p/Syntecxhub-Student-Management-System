@@ -26,8 +26,7 @@ It lets you add, update, delete, view, list, and analyze student records — all
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/student-management-system.git
-cd student-management-system
+git clone https://github.com/kuldeep811p/Syntecxhub-Student-Management-System
 
 # Run the application
 python main.py
